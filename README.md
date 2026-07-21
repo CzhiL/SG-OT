@@ -1,6 +1,7 @@
 # Not All Tokens Matter: Semantic-Guided Token-Selective Optimal Transport for Brain-Image Alignment
 
 This repository is the official implementation of SG-OT. 
+
 Our codebase is developed based on [OT](https://github.com/NKUShaw/OT-Alignment4brain-to-image), which itself is built upon the [UMBRAE](https://github.com/weihaox/UMBRAE).
 
 
