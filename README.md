@@ -8,6 +8,8 @@ Our codebase is developed based on [OT](https://github.com/NKUShaw/OT-Alignment4
 ## Usage
 For detailed data preparation and the core training procedures, please refer to [UMBRAE](https://github.com/weihaox/UMBRAE).
 
+The captions used in our experiments are obtained from the [COCO](https://cocodataset.org/#home).
+
 ### Training
 
 #### Single-Subject Training
